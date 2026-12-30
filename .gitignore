@@ -1,0 +1,26 @@
+# Rust build artifacts
+target/
+**/target/
+
+# Environment configurations with credentials
+.env
+*.env
+backend/.env
+!backend/.env.example
+
+# Local PostgreSQL standalone binaries and database cluster
+pgsql/
+*.log
+
+# Node / Vite frontend artifacts
+node_modules/
+dist/
+
+# Operating system & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env.*
+!.env.example
+!**/.env.example
